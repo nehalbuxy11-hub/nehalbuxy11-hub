@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Nehal 👋
 
-<!--
-**nehalbuxy11-hub/nehalbuxy11-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+B.Tech Computer Science Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently Learning:
+- Python
+- Java
+- Data Structures & Algorithms
+
+Interested In:
+- Software Development
+- AI Tools
+- Cloud Technologies
+
+Current Goals:
+- Build Strong DSA Foundations
+- Create Real-World Projects
+- Participate in Hackathons
+- Prepare for Top Tech Companies
+
